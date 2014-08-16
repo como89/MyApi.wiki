@@ -20,4 +20,7 @@ After that, you have to initiate the connection with :
 
 `myapi.connect();`
 
-Other informations will coming soon...
+### Close connection
+You can close the connection with this :
+
+`myapi.disconnect();`
