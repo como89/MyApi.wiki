@@ -19,3 +19,5 @@ init(String host,int port,String userName,String password,String database);
 After that, you have to initiate the connection with :
 
 `myapi.connect();`
+
+Other informations will coming soon...
