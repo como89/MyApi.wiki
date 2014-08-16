@@ -14,3 +14,6 @@ Ps- Numbers are the number for the parameter, like number 1, etc.
 1. This parameter his for the colomnName.
 2. This parameter his for the TypeData(This is a enum) (Ex : String, int ,double, etc.).
 3. This parameter his for the value of the column or the weight according to the type of the column.
+4. This parameter his to know if the column accept null values.
+5. This parameter his to know if the column his primary.
+6. This parameter his to know if the column have to be autoIncremented.
