@@ -1,1 +1,1 @@
-## Querry CREATE
+## Create a table.
