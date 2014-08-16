@@ -17,3 +17,16 @@ Ps- Numbers are the number for the parameter, like number 1, etc.
 4. This parameter his to know if the column accept null values.
 5. This parameter his to know if the column his primary.
 6. This parameter his to know if the column have to be autoIncremented.
+
+## Delete a table.
+To delete a table, use this method :
+
+`myapi.deleteTable(String tableName);`
+
+## Insert values in table.
+To insert value in table, use this method :
+
+`myapi.insertValues(TableProperties tableProperties);`
+
+Has you see, you need a TableProperties.
+To create 
