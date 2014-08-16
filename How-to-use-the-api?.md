@@ -12,6 +12,6 @@ Use the init method :
 
 init(String host,int port,String userName,String password,String database);
 
-Exemple,
+**Exemple,**
 
 `myapi.init("host",3306,"userName","password","database");`
