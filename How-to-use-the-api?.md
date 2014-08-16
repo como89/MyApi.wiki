@@ -9,6 +9,7 @@ To create a instance, simply do this :
 You will need to specified the information of the connection to the database.
 
 Use the init method :
+
 init(String host,int port,String userName,String password,String database);
 
 `myapi.init("host",3306,"userName","password","database");`
