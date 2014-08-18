@@ -29,6 +29,48 @@ To insert value in table, use this method :
 `myapi.insertValues(TableProperties tableProperties);`
 
 Has you see, you need a TableProperties.
-To create 
+To create a instance of TableProperties, you have to do this :
 
-More information will coming soon...
+`TableProperties tp = new TableProperties(String tableName, String[] columnNames, Object[] value);`
+
+You have to speficied the table name, the columns names in a table and the object value in a table who are with the column.
+
+The objects type accepted by MyApi are :
+* Integer
+* Double
+* String
+* Character (char)
+* Float
+* Boolean
+
+
+##Update value in table.
+
+To update a value in table, use this method :
+
+`myapi.updateValue(TableProperties tableProperties, Condition condition);`
+
+You need a tableProperties object and a condition object.
+
+You know how to create a tableProperties object, now i will explain you how to create a condition object.
+
+The condition object is the condition for the request. It is after 'where' in sql request.
+
+To create a condition instance, do this :
+
+`Condition c = new Condition(String column, Object value, TypeCondition type);`
+
+You have to specified the column name, the object value and the type of the condition.(EQUALS,GREATER,etc.)
+
+
+##Select values in table.
+
+To select values in table, use this method :
+
+`myapi.selectValues(TableProperties tableProperties, Condition condition);`
+
+For the TableProperties, use this constructor :
+
+`new TableProperties(String tableName, String[] colomnNames);`, You don't need object values, because select will select values for you.
+
+This method will return a TableData object which you can get the values and the api response, to know if the method work or not.
