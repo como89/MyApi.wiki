@@ -73,4 +73,6 @@ For the TableProperties, use this constructor :
 
 `new TableProperties(String tableName, String[] colomnNames);`, You don't need object values, because select will select values for you.
 
+And the Condition object is not necessary, you can put null if you don't have condition.
+
 This method will return a TableData object which you can get the values and the api response, to know if the method work or not.
