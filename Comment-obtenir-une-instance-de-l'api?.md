@@ -12,7 +12,7 @@ Vous devrez spécifié les informations de la connexion à la base de données.
 
 Utilisez la méthode d'initialisation: 
 
-`init(chaîne hôte, le port int, String username, password String, base de données String);` 
+`init(chaîne hôte, int port, String username, String password, String base de données);` 
 
 Par exemple, 
 
