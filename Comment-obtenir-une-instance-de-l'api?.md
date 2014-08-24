@@ -16,7 +16,7 @@ init(String host,int port,String userName,String password,String database);
 
 Par exemple, 
 
-`myapi.init("host", 3306, "username", "password", "base de données");` 
+`myapi.init("host",3306,"userName","password","database");` 
 
 Après cela, vous devez lancer la connexion avec: 
 
