@@ -1,0 +1,79 @@
+## Créer une table. 
+
+Pour créer une table, vous devez utiliser cette méthode: 
+
+`myapi.createTable(String tableName,List<Columns> listcolomns, boolean existCondition);`
+
+Comme vous pouvez le voir, vous avez besoin d'une liste de colonnes. Pour créer une colonne, procédez comme suit: 
+
+`Columns column = new Columns(String colomnName,TypeData typeData,int value,boolean isNull,boolean primary,boolean autoIncremented);`
+
+Ok, je vois que vous ne savez pas ce que sont ces paramètres. 
+
+Numéros PS sont le numéro du paramètre, comme le numéro 1, etc 
+
+1. Ce paramètre est pour la colomnName. 
+2. Ce paramètre set pour le TypeData (Il s'agit d'une énumération) (Ex: String, int, double, etc). 
+3. Ce paramètre est pour la valeur de la colonne ou de la largeur en fonction du type de la colonne. 
+4. Ce paramètre est de savoir si la colonne accepte les valeurs NULL. 
+5. Ce paramètre est de savoir si la colonne est primaire. 
+6. Ce paramètre est de savoir si la colonne doit être auto-incrémentée. 
+
+## Supprimer une table. 
+
+Pour supprimer une table, utilisez cette méthode: 
+
+`myapi.deleteTable(String tableName);`
+
+## Insérer des valeurs dans une table. 
+
+Pour insérer des valeurs dans une table, utilisez cette méthode: 
+
+`myapi.insertValues(TableProperties tableProperties);`
+
+Comme vous pouvez le voir, vous avez de besoin d'un TableProperties. Pour créer une instance de TableProperties, vous devez faire ceci: 
+
+`TableProperties tp = new TableProperties(String tableName, String[] columnNames, Object[] value);`
+
+Vous devez spécifier le nom de la table, les noms des colonnes dans un tableau et la valeur de l'objet qui provient de la colonne dans un tableau. Chaque colonne doit avoir une valeur.
+
+Les types acceptés par MyApi sont: 
+
+* Integer
+* Double 
+* String 
+* Character (char) 
+* Float 
+* Boolean
+ 
+## Mise à jour d'une valeur dans une table. 
+
+Pour mettre à jour une valeur dans la table, utilisez cette méthode: 
+
+`myapi.updateValue(TableProperties tableProperties, Condition condition);`
+
+Vous avez besoin d'un objet tableProperties et un objet de condition. 
+
+Vous savez comment créer un objet tableProperties, maintenant je vais vous expliquer comment créer un objet de condition. 
+
+L'objet de Condition est la condition de la requête. C'est après 'where' dans sql. 
+
+Pour créer une instance de Condition, procédez comme suit: 
+
+`Condition c = new Condition(String column, Object value, TypeCondition type);`
+
+Vous devez préciser le nom de la colonne, la valeur de l'objet et le type de la condition. (Égale, plus grand, etc.) 
+
+## Sélectionnez les valeurs dans la table. 
+
+Pour sélectionner des valeurs dans la table, utilisez cette méthode: 
+
+`myapi.selectValues(TableProperties tableProperties, Condition condition);`
+
+Pour l'objet TableProperties, utilisez ce constructeur: 
+
+`new TableProperties(String tableName, String[] colomnNames);`, Vous n'avez pas besoin du tableau des valeurs, parce que 'select' choisira les valeurs pour vous. 
+
+Et l'objet Condition n'est pas nécessaire, vous pouvez mettre null si vous n'avez pas de condition. 
+
+Cette méthode renvoie un objet TableData que vous pouvez obtenir les valeurs et la réponse de l'API, à savoir si la méthode fonctionne ou pas.
