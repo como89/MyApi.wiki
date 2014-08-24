@@ -10,6 +10,9 @@ English pages :
 * [How to get the instance of the Api? ](https://github.com/como89/MyApi/wiki/How-to-get-the-instance-of-the-Api%3F)
 * [How to use the api? ](https://github.com/como89/MyApi/wiki/How-to-use-the-api%3F)
 
-French pages (coming soon...)
+French pages :
+* [Comment inclure ma librairie dans votre projet?](https://github.com/como89/MyApi/wiki/Comment-inclure-ma-librairie-dans-ton-projet%3F)
+* [Comment obtenir une instance de l'api?](https://github.com/como89/MyApi/wiki/Comment-obtenir-une-instance-de-l'api%3F)
+* [Comment utiliser l'api? ](https://github.com/como89/MyApi/wiki/Comment-utiliser-l'api%3F)
 
 
