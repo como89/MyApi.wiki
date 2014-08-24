@@ -4,7 +4,7 @@ L'instance de l'API est nécessaire d'être créer.
 
 Pour créer une instance, il suffit de faire ceci: 
 
-`MyApi MyApi = new MyApi();` 
+`MyApi myapi = new MyApi();` 
 
 ## Initiation de la connexion. 
 
