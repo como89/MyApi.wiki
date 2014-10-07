@@ -7,7 +7,7 @@ Vous pouvez utiliser la méthode avec ceci :
 
 Cette méthode permet de retirer une ligne dans votre table qui ont la ou les conditions.
 
-## Paramètre unique dans l'object des colomns.
+## Paramètre unique dans l'objet des colomns.
 
 Vous pouvez spécifier si la colonne est unique.
 
