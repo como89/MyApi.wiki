@@ -13,7 +13,7 @@ You can use this method to add a column in a table, if it is already created.
 `myapi.addColumns(String tableName,List<Columns> listColumns, boolean hisIgnore);`
 The boolean hisIgnore is a boolean when it is true, it do a copy of the table and restore data, after the modification. False will ignore this.
 
-#Change Column method.
+##Change Column method.
 You can use this method to change a column in a table, if it is already created.
 `myapi.changeColumn(String tableName, String oldColumnName, Columns newColumn, boolean hisIgnore);`
 In this method, you just have to specified the old column name and the new columns object.
