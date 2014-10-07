@@ -15,6 +15,6 @@ French pages :
 * [Comment inclure ma librairie dans votre projet?](https://github.com/como89/MyApi/wiki/Comment-inclure-ma-librairie-dans-ton-projet%3F)
 * [Comment obtenir une instance de l'api?](https://github.com/como89/MyApi/wiki/Comment-obtenir-une-instance-de-l'api%3F)
 * [Comment utiliser l'api? ](https://github.com/como89/MyApi/wiki/Comment-utiliser-l'api%3F)
-*[Qu'est ce qu'il y a de nouveau dans la version 1.1?](https://github.com/como89/MyApi/wiki/Qu'est-ce-qu'il-y-a-de-nouveau-dans-la-version-1.1%3F)
+* [Qu'est ce qu'il y a de nouveau dans la version 1.1?](https://github.com/como89/MyApi/wiki/Qu'est-ce-qu'il-y-a-de-nouveau-dans-la-version-1.1%3F)
 
 
