@@ -19,10 +19,15 @@ Cette méthode permet de calculer le nombre de ligne dans votre table.
 Exemple d'utilisation de la méthode : 
 
 `TableProperties tp = new TableProperties("tableExemple",new String["colomneExemple"]);
+
 Condition c = new Condition("conditionExemple",12345,TypeCondition.EQUALS);
+
  TableData td = myapi.countRows(tp,c);
+
 if(td.getResponse == ApiResponse.SUCCESS){
+
 int nbLigne = td.getMapValue().size();
+
 }`
 
 Le reste à venir...
