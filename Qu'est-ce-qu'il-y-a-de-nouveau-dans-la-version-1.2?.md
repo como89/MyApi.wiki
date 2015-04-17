@@ -21,3 +21,5 @@ Condition c = new Condition("conditionExemple",12345,TypeCondition.EQUALS);
 if(td.getResponse == ApiResponse.SUCCESS){
 int nbLigne = td.getMapValue().size();
 }`
+
+Le reste à venir...
