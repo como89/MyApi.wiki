@@ -6,8 +6,7 @@ Pour initialisé une base de donnée avec SQLite, vous devez faire un init(path)
 Exemple d'utilisation du SQLite : 
 
 `Myapi myapi = new MyApi();
-myapi.init("votrecheminverslabasededonnee/basededonne.db");
-
+myapi.init("votrecheminverslabasededonnee/basededonne.db");\n
 myapi.connect();
 //Les autres méthodes restent le mêmes.`
 
