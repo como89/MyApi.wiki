@@ -11,7 +11,7 @@ myapi.init("votrecheminverslabasededonnee/basededonne.db");
 
 myapi.connect();
 
-//Les autres méthodes restent le mêmes.`
+//Les autres méthodes restent les mêmes.`
 
 * **Ajout de la méthode "CountRows".**
 Cette méthode permet de calculer le nombre de ligne dans votre table.
