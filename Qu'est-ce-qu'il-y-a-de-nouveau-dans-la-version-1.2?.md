@@ -7,6 +7,7 @@ Exemple d'utilisation du SQLite :
 
 `Myapi myapi = new MyApi();
 myapi.init("votrecheminverslabasededonnee/basededonne.db");
+
 myapi.connect();
 //Les autres méthodes restent le mêmes.`
 
