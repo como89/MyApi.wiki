@@ -16,5 +16,6 @@ French pages :
 * [Comment obtenir une instance de l'api?](https://github.com/como89/MyApi/wiki/Comment-obtenir-une-instance-de-l'api%3F)
 * [Comment utiliser l'api? ](https://github.com/como89/MyApi/wiki/Comment-utiliser-l'api%3F)
 * [Qu'est ce qu'il y a de nouveau dans la version 1.1?](https://github.com/como89/MyApi/wiki/Qu'est-ce-qu'il-y-a-de-nouveau-dans-la-version-1.1%3F)
+* [Qu'est-ce qu'il y a de nouveau dans la version 1.2?](https://github.com/como89/MyApi/wiki/Qu%27est-ce-qu%27il-y-a-de-nouveau-dans-la-version-1.2%3F) (En édition... pas terminé)
 
 
