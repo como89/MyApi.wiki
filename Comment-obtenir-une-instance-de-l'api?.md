@@ -10,6 +10,12 @@ Pour créer une instance, il suffit de faire ceci:
 Vous devez procédé comme suit : 
 `MyApi myapi = MyApiLib.createInstance("myProjectName");`
 
+Vous pouvez obtenir une instance de l'api depuis la classe MyApiLib avec : 
+`MyApi myapi = MyApiLib.getInstance("myProjectName");`
+
+Vous pouvez aussi retirer une instance de l'api avec cette méthode : 
+`MyApiLib.removeInstance("myProjectName");`
+
 ## Initiation de la connexion. 
 
 Vous devrez spécifié les informations de la connexion à la base de données. 
