@@ -4,7 +4,11 @@ L'instance de l'API est nécessaire d'être créer.
 
 Pour créer une instance, il suffit de faire ceci: 
 
-`MyApi myapi = new MyApi();` 
+`MyApi myapi = new MyApi();`
+ 
+**Attention** depuis la version 1.3, la création d'instance de l'api a changé.
+Vous devez procédé comme suit : 
+`MyApi myapi = MyApiLib.createInstance("myProjectName");`
 
 ## Initiation de la connexion. 
 
