@@ -48,10 +48,12 @@ Les types acceptés par MyApi sont:
 
 * Integer
 * Double 
-* String 
+* String (Varchar)
 * Character (char) 
 * Float 
 * Boolean
+* Long (Signed BigInt)
+* Text (Text) - Big String for long text
  
 ## Mise à jour d'une valeur dans une table. 
 
@@ -70,6 +72,12 @@ Pour créer une instance de Condition, procédez comme suit:
 `Condition c = new Condition(String column, Object value, TypeCondition type);`
 
 Vous devez préciser le nom de la colonne, la valeur de l'objet et le type de la condition. (Égale, plus grand, etc.) 
+
+Vous pouvez aussi utiliser le multiple conditions en utilisant ce constructeur :
+
+`Condition c = new Condition(String[] column, Object[] value, TypeCondition[] type, boolean[] choice);`
+
+Vous devez préciser un tableau de nom de colonne, avec un tableau de valeurs, un tableau des types de conditions et un tableau de choix. Les trois premiers paramètres doivent avoir le même nombre de valeurs. Le dernier paramètre est un tableau de choix (ET, OU) Par exemple, si la permière condition ET (choix) la deuxième condition sont vraies, on effectue la mise à jour. Le choix est vrai pour un ET et faux pour un OU.
 
 ## Sélectionnez les valeurs dans la table. 
 
