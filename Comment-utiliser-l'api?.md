@@ -83,4 +83,4 @@ Pour l'objet TableProperties, utilisez ce constructeur:
 
 Et l'objet Condition n'est pas nécessaire, vous pouvez mettre null si vous n'avez pas de condition. 
 
-Cette méthode renvoie un objet TableData que vous pouvez obtenir les valeurs et la réponse de l'API, à savoir si la méthode fonctionne ou pas.
+Cette méthode renvoie un objet TableData qui vous permet d'obtenir les valeurs et la réponse de l'API, à savoir si la méthode fonctionne ou pas.
