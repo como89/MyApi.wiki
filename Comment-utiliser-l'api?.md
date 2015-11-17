@@ -6,7 +6,7 @@ Pour créer une table, vous devez utiliser cette méthode:
 
 Comme vous pouvez le voir, vous avez besoin d'une liste de colonnes. Pour créer une colonne, procédez comme suit: 
 
-`Columns column = new Columns(String colomnName,TypeData typeData,int value,boolean isNull,boolean primary,boolean autoIncremented);`
+`Columns column = new Columns(String colomnName,TypeData typeData,int value,boolean isNull,boolean primary, boolean autoIncremented, boolean unique);`
 
 Ok, je vois que vous ne savez pas ce que sont ces paramètres. 
 
@@ -18,6 +18,13 @@ Numéros PS sont le numéro du paramètre, comme le numéro 1, etc
 4. Ce paramètre est de savoir si la colonne accepte les valeurs NULL. 
 5. Ce paramètre est de savoir si la colonne est primaire. 
 6. Ce paramètre est de savoir si la colonne doit être auto-incrémentée. 
+7. Ce paramètre est de savoir si la colonne est unique.
+
+Si vous ajouter un double, vous devez utiliser ce constructeur de Columns : 
+
+`Columns column = new Columns (String columnName, TypeData typeData, int displaySize, int decimalNumber, boolean isNull,boolean primary, boolean autoIncremented, boolean unique);`
+
+À la place de value, il y a deux nouveaux paramètre, le premier est le nombre de chiffre que le double peut être et le second est le nombre de décimale.
 
 ## Supprimer une table. 
 
