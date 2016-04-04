@@ -1,5 +1,5 @@
-# *WARNING*
-This wiki is deprecated because the new version of MyApi (2.0) not use these method.
+##  *WARNING*
+### This wiki is deprecated because the new version of MyApi (2.0) not use these method.
 
 Welcome to the MyApi wiki!
 
