@@ -1,3 +1,6 @@
+# *WARNING*
+This wiki is deprecated because the new version of MyApi (2.0) not use these method.
+
 Welcome to the MyApi wiki!
 
 In this wiki, i will explain to you how to use my API.
