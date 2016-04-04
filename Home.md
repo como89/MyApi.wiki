@@ -11,6 +11,7 @@
 4. Some examples on how to use it.
 
 And that's all!
+
 If you want to search by yourself, you can check in the javadoc : [Javadoc of MyApi](http://como89.github.io/MyApi/doc/)
 
 If you have some questions, you can contact with me on my [twitter](https://twitter.com/como89) or my gmail account at como89.dev@gmail.com.
